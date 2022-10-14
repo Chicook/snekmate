@@ -1,5 +1,4 @@
 # Ignore all Visual Studio Code settings
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -16,11 +15,9 @@
 node_modules
 
 # dotenv environment variable files
-.env
 .env.development.local
 .env.test.local
 .env.production.local
-.env.local
 
 # Log files
 npm-debug.log*
@@ -47,3 +44,4 @@ yarn-error.log*
 bin
 cache
 out
+config.bat
